@@ -1,0 +1,26 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package percobaan.pkg2;
+import javax.swing.JOptionPane;
+public class Percobaan2 {
+    public static void main(String[] args) {
+        // TODO code application logic here
+        //mendeklarasikan variabel
+        int data [][] = {{4,6,4,2,8,4,2,10},{4,6,4,2,8,4,2,10}};
+        int jumlah =0;
+        int elemen =0;
+        
+        System.out.println("===DATA ARRAY===");
+        for(int a = 0; a <data.length; a++) {
+            for (int b = 0; b <data[0].length; b++) {
+                System.out.print(data [a][b] + " ");
+                jumlah += data [a][b];
+                elemen++;
+            }
+            System.out.println();
+        }
+    }
+    
+}
