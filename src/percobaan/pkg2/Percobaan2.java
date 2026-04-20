@@ -27,6 +27,21 @@ public class Percobaan2 {
         System.out.println("jumlah semua Elemen : " + jumlah);
         System.out.println("Total Elemen : "+ elemen);
         System.out.println("Rata-Rata :"+ rata);
+        
+        //untuk menentukan nilai yang di cari
+        int cari = Integer.parseInt(JOptionPane.showInputDialog("Masukkan Nilai Yang Dicari : "));
+        //mengecek kebenaran
+        boolean ketemu =false;
+        String posisi =""; //Tampilkan semua indeks
+        for (int a = 0; a<data.length; a++)  {
+            for (int b = 0; b <data[0].length; b++)  {
+                if (data[a][b] == cari) {
+                    ketemu =true;
+                    posisi+= " [" + a +","+ b + " ] ";
+                }
+            }
+            
+        }
     }
     
 }
