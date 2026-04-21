@@ -21,6 +21,18 @@ public class Percobaan2 {
             }
             System.out.println();
         }
+         int ganjill = 0;
+        for (int a = 0; a <data.length; a++) {
+            for (int b = 0; b <data[0].length; b++) {
+                if (b % 2 == 1) {
+                    ganjill += data[a][b];
+                }
+                
+            }
+        }
+        
+        System.out.println("jumlah elemen indeks kolom ganjil = " + ganjill);
+        
         //mencari , jumlah, elemen dan rata-rata
         double rata;
         rata= (double) jumlah / elemen;
